@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=f74de564" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=1888931d" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=0bf8" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=2ad0" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E8%BF%99%E4%B8%96%E7%95%8C%E5%A6%82%E6%AD%A4%E5%AF%82%E9%9D%99%EF%BC%8C%E6%98%AF%E5%9B%A0%E4%B8%BA%E6%88%91%E4%B8%80%E7%9B%B4%E5%9C%A8%E7%AD%89%E4%BD%A0%E7%9A%84%E5%A3%B0%E9%9F%B3%E3%80%82;The%20world%20is%20so%20quiet%20because%20I%27ve%20been%20waiting%20to%20hear%20your%20voice." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E8%B0%81%E8%91%AC%E6%88%91%E4%BA%8E%E6%95%85%E5%9C%9F%E4%B9%8B%E4%B8%8A%E5%85%AE%EF%BC%81;MYMEMORY%20WARNING%3A%20YOU%20USED%20ALL%20AVAILABLE%20FREE%20TRANSLATIONS%20FOR%20TODAY.%20NEXT%20AVAILABLE%20IN%2024%20HOURS%2000%20MINUTES%2000%20SECONDS%20VISIT%20HTTPS%3A//MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP%20TO%20TRANSLATE%20MORE" alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>这世界如此寂静，是因为我一直在等你的声音。</p>
-<p align="center"><b>🎯 English：</b>The world is so quiet because I've been waiting to hear your voice.</p>
-<p align="center"><sub>— 我有一座恐怖屋</sub></p>
+<p align="center"><b>🎯 中文：</b>谁葬我于故土之上兮！</p>
+<p align="center"><b>🎯 English：</b>MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE</p>
+<p align="center"><sub>— 遮天</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
