@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=1888931d" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=66c3982c" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=2ad0" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=1f4f" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E8%B0%81%E8%91%AC%E6%88%91%E4%BA%8E%E6%95%85%E5%9C%9F%E4%B9%8B%E4%B8%8A%E5%85%AE%EF%BC%81;MYMEMORY%20WARNING%3A%20YOU%20USED%20ALL%20AVAILABLE%20FREE%20TRANSLATIONS%20FOR%20TODAY.%20NEXT%20AVAILABLE%20IN%2024%20HOURS%2000%20MINUTES%2000%20SECONDS%20VISIT%20HTTPS%3A//MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP%20TO%20TRANSLATE%20MORE" alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%A6%82%E6%97%A0%E5%BF%85%E8%A6%81%EF%BC%8C%E5%8B%BF%E5%A2%9E%E5%AE%9E%E4%BD%93%E3%80%82;Do%20not%20multiply%20entities%20beyond%20necessity." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>谁葬我于故土之上兮！</p>
-<p align="center"><b>🎯 English：</b>MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE</p>
-<p align="center"><sub>— 遮天</sub></p>
+<p align="center"><b>🎯 中文：</b>如无必要，勿增实体。</p>
+<p align="center"><b>🎯 English：</b>Do not multiply entities beyond necessity.</p>
+<p align="center"><sub>— 箴言书注</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
