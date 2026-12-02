@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=66c3982c" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=50d1e960" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=1f4f" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=f4c3" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%A6%82%E6%97%A0%E5%BF%85%E8%A6%81%EF%BC%8C%E5%8B%BF%E5%A2%9E%E5%AE%9E%E4%BD%93%E3%80%82;Do%20not%20multiply%20entities%20beyond%20necessity." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E6%88%91%E4%BB%AC%E7%BB%88%E5%B0%86%E5%9C%A8%E6%B2%A1%E6%9C%89%E9%BB%91%E6%9A%97%E7%9A%84%E5%9C%B0%E6%96%B9%E7%9B%B8%E8%A7%81%E3%80%82;We%20will%20finally%20meet%20in%20a%20place%20without%20darkness." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>如无必要，勿增实体。</p>
-<p align="center"><b>🎯 English：</b>Do not multiply entities beyond necessity.</p>
-<p align="center"><sub>— 箴言书注</sub></p>
+<p align="center"><b>🎯 中文：</b>我们终将在没有黑暗的地方相见。</p>
+<p align="center"><b>🎯 English：</b>We will finally meet in a place without darkness.</p>
+<p align="center"><sub>— 1984</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
