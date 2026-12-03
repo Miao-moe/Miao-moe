@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=50d1e960" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=5e916d54" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=f4c3" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=8f7a" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E6%88%91%E4%BB%AC%E7%BB%88%E5%B0%86%E5%9C%A8%E6%B2%A1%E6%9C%89%E9%BB%91%E6%9A%97%E7%9A%84%E5%9C%B0%E6%96%B9%E7%9B%B8%E8%A7%81%E3%80%82;We%20will%20finally%20meet%20in%20a%20place%20without%20darkness." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%A4%A9%E4%B9%8B%E9%81%93%E5%88%A9%E8%80%8C%E4%B8%8D%E5%AE%B3%EF%BC%8C%E4%BA%BA%E4%B9%8B%E9%81%93%E4%B8%BA%E8%80%8C%E4%B8%8D%E4%BA%89%E3%80%82;The%20way%20of%20Heaven%20benefits%20without%20harming%2C%20and%20the%20way%20of%20man%20acts%20without%20contending." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>我们终将在没有黑暗的地方相见。</p>
-<p align="center"><b>🎯 English：</b>We will finally meet in a place without darkness.</p>
-<p align="center"><sub>— 1984</sub></p>
+<p align="center"><b>🎯 中文：</b>天之道利而不害，人之道为而不争。</p>
+<p align="center"><b>🎯 English：</b>The way of Heaven benefits without harming, and the way of man acts without contending.</p>
+<p align="center"><sub>— 老子</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
