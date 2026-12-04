@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=5e916d54" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=8a8efa35" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=8f7a" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=23fd" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%A4%A9%E4%B9%8B%E9%81%93%E5%88%A9%E8%80%8C%E4%B8%8D%E5%AE%B3%EF%BC%8C%E4%BA%BA%E4%B9%8B%E9%81%93%E4%B8%BA%E8%80%8C%E4%B8%8D%E4%BA%89%E3%80%82;The%20way%20of%20Heaven%20benefits%20without%20harming%2C%20and%20the%20way%20of%20man%20acts%20without%20contending." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%AE%87%E5%AE%99%E4%B8%AD%EF%BC%8C%E4%BD%A0%E5%86%8D%E5%BF%AB%E9%83%BD%E6%9C%89%E6%AF%94%E4%BD%A0%E5%BF%AB%E7%9A%84%EF%BC%8C%E4%BD%A0%E5%86%8D%E6%85%A2%E5%8F%88%E6%9C%89%E6%AF%94%E4%BD%A0%E6%85%A2%E7%9A%84%E3%80%82;In%20the%20universe%2C%20no%20matter%20how%20fast%20you%20are%2C%20there%20will%20always%20be%20someone%20faster%20than%20you%2C%20and%20no%20matter%20how%20slow%20you%20are%2C%20there%20will%20always%20be%20someone%20slower%20than%20you." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>天之道利而不害，人之道为而不争。</p>
-<p align="center"><b>🎯 English：</b>The way of Heaven benefits without harming, and the way of man acts without contending.</p>
-<p align="center"><sub>— 老子</sub></p>
+<p align="center"><b>🎯 中文：</b>宇宙中，你再快都有比你快的，你再慢又有比你慢的。</p>
+<p align="center"><b>🎯 English：</b>In the universe, no matter how fast you are, there will always be someone faster than you, and no matter how slow you are, there will always be someone slower than you.</p>
+<p align="center"><sub>— 三体II: 黑暗森林</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
