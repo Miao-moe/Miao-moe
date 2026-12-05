@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=8a8efa35" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=f9078ccb" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=23fd" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=2cef" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%AE%87%E5%AE%99%E4%B8%AD%EF%BC%8C%E4%BD%A0%E5%86%8D%E5%BF%AB%E9%83%BD%E6%9C%89%E6%AF%94%E4%BD%A0%E5%BF%AB%E7%9A%84%EF%BC%8C%E4%BD%A0%E5%86%8D%E6%85%A2%E5%8F%88%E6%9C%89%E6%AF%94%E4%BD%A0%E6%85%A2%E7%9A%84%E3%80%82;In%20the%20universe%2C%20no%20matter%20how%20fast%20you%20are%2C%20there%20will%20always%20be%20someone%20faster%20than%20you%2C%20and%20no%20matter%20how%20slow%20you%20are%2C%20there%20will%20always%20be%20someone%20slower%20than%20you." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E6%96%B9%E5%AF%B8%E4%B9%8B%E9%97%B4%EF%BC%8C%E6%B7%B1%E4%B8%8D%E8%A7%81%E5%BA%95%E5%95%8A%E3%80%82;Within%20a%20small%20space%2C%20the%20depth%20is%20unfathomable." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>宇宙中，你再快都有比你快的，你再慢又有比你慢的。</p>
-<p align="center"><b>🎯 English：</b>In the universe, no matter how fast you are, there will always be someone faster than you, and no matter how slow you are, there will always be someone slower than you.</p>
-<p align="center"><sub>— 三体II: 黑暗森林</sub></p>
+<p align="center"><b>🎯 中文：</b>方寸之间，深不见底啊。</p>
+<p align="center"><b>🎯 English：</b>Within a small space, the depth is unfathomable.</p>
+<p align="center"><sub>— 三体</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
