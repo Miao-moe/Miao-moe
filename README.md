@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=f9078ccb" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=9173d8e0" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=2cef" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=e89b" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E6%96%B9%E5%AF%B8%E4%B9%8B%E9%97%B4%EF%BC%8C%E6%B7%B1%E4%B8%8D%E8%A7%81%E5%BA%95%E5%95%8A%E3%80%82;Within%20a%20small%20space%2C%20the%20depth%20is%20unfathomable." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%A4%A9%E4%B8%8A%E5%89%91%E4%BB%99%E4%B8%89%E7%99%BE%E4%B8%87%EF%BC%8C%E8%A7%81%E6%88%91%E4%B9%9F%E9%A1%BB%E5%B0%BD%E4%BD%8E%E7%9C%89;There%20are%20three%20million%20sword%20immortals%20in%20heaven%2C%20but%20they%20must%20lower%20their%20eyes%20when%20they%20see%20me." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>方寸之间，深不见底啊。</p>
-<p align="center"><b>🎯 English：</b>Within a small space, the depth is unfathomable.</p>
-<p align="center"><sub>— 三体</sub></p>
+<p align="center"><b>🎯 中文：</b>天上剑仙三百万，见我也须尽低眉</p>
+<p align="center"><b>🎯 English：</b>There are three million sword immortals in heaven, but they must lower their eyes when they see me.</p>
+<p align="center"><sub>— 修真</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
