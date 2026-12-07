@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=9173d8e0" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=fdedffb0" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=e89b" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=093d" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%A4%A9%E4%B8%8A%E5%89%91%E4%BB%99%E4%B8%89%E7%99%BE%E4%B8%87%EF%BC%8C%E8%A7%81%E6%88%91%E4%B9%9F%E9%A1%BB%E5%B0%BD%E4%BD%8E%E7%9C%89;There%20are%20three%20million%20sword%20immortals%20in%20heaven%2C%20but%20they%20must%20lower%20their%20eyes%20when%20they%20see%20me." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E6%B1%9F%E6%B9%96%E5%8F%AF%E8%83%BD%E5%9B%A0%E4%B8%BA%E5%B0%91%E4%BA%86%E8%B0%81%E8%80%8C%E5%A4%B1%E8%89%B2%EF%BC%8C%E5%8D%B4%E4%B8%8D%E4%BC%9A%E5%9B%A0%E4%B8%BA%E5%B0%91%E4%BA%86%E8%B0%81%E5%90%8E%E5%B0%B1%E4%B8%8D%E5%86%8D%E6%98%AF%E6%B1%9F%E6%B9%96%E3%80%82;The%20martial%20world%20may%20lose%20its%20luster%20because%20someone%20is%20missing%2C%20but%20it%20will%20not%20cease%20to%20be%20the%20martial%20world%20because%20someone%20is%20missing." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>天上剑仙三百万，见我也须尽低眉</p>
-<p align="center"><b>🎯 English：</b>There are three million sword immortals in heaven, but they must lower their eyes when they see me.</p>
-<p align="center"><sub>— 修真</sub></p>
+<p align="center"><b>🎯 中文：</b>江湖可能因为少了谁而失色，却不会因为少了谁后就不再是江湖。</p>
+<p align="center"><b>🎯 English：</b>The martial world may lose its luster because someone is missing, but it will not cease to be the martial world because someone is missing.</p>
+<p align="center"><sub>— 高手寂寞</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
