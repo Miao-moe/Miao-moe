@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=fdedffb0" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=f53d3762" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=093d" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=fa58" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E6%B1%9F%E6%B9%96%E5%8F%AF%E8%83%BD%E5%9B%A0%E4%B8%BA%E5%B0%91%E4%BA%86%E8%B0%81%E8%80%8C%E5%A4%B1%E8%89%B2%EF%BC%8C%E5%8D%B4%E4%B8%8D%E4%BC%9A%E5%9B%A0%E4%B8%BA%E5%B0%91%E4%BA%86%E8%B0%81%E5%90%8E%E5%B0%B1%E4%B8%8D%E5%86%8D%E6%98%AF%E6%B1%9F%E6%B9%96%E3%80%82;The%20martial%20world%20may%20lose%20its%20luster%20because%20someone%20is%20missing%2C%20but%20it%20will%20not%20cease%20to%20be%20the%20martial%20world%20because%20someone%20is%20missing." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E6%B7%B1%E6%83%85%E9%9A%90%E7%8E%B0%E7%9C%89%E5%AE%87%E9%97%B4%EF%BC%8C%E4%BB%96%E4%BA%BA%E5%B7%B2%E7%9F%A5%E6%88%91%E7%9B%B8%E6%80%9D%E3%80%82;My%20deep%20affection%20is%20evident%20in%20my%20furrowed%20brow%2C%20and%20others%20are%20aware%20of%20my%20longing." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>江湖可能因为少了谁而失色，却不会因为少了谁后就不再是江湖。</p>
-<p align="center"><b>🎯 English：</b>The martial world may lose its luster because someone is missing, but it will not cease to be the martial world because someone is missing.</p>
-<p align="center"><sub>— 高手寂寞</sub></p>
+<p align="center"><b>🎯 中文：</b>深情隐现眉宇间，他人已知我相思。</p>
+<p align="center"><b>🎯 English：</b>My deep affection is evident in my furrowed brow, and others are aware of my longing.</p>
+<p align="center"><sub>— 阴阳师</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
