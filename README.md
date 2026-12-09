@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=f53d3762" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=28b0f825" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=fa58" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=b25f" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E6%B7%B1%E6%83%85%E9%9A%90%E7%8E%B0%E7%9C%89%E5%AE%87%E9%97%B4%EF%BC%8C%E4%BB%96%E4%BA%BA%E5%B7%B2%E7%9F%A5%E6%88%91%E7%9B%B8%E6%80%9D%E3%80%82;My%20deep%20affection%20is%20evident%20in%20my%20furrowed%20brow%2C%20and%20others%20are%20aware%20of%20my%20longing." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E6%80%8E%E6%A0%B7%E9%83%BD%E5%A5%BD%EF%BC%8C%E5%8F%AA%E8%A6%81%E8%83%BD%E8%AE%A9%E4%BB%96%E4%BB%AC%E5%8F%91%E7%AC%91%E5%B0%B1%E5%A5%BD%E3%80%82;Anything%20is%20fine%2C%20as%20long%20as%20it%20makes%20them%20laugh." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>深情隐现眉宇间，他人已知我相思。</p>
-<p align="center"><b>🎯 English：</b>My deep affection is evident in my furrowed brow, and others are aware of my longing.</p>
-<p align="center"><sub>— 阴阳师</sub></p>
+<p align="center"><b>🎯 中文：</b>怎样都好，只要能让他们发笑就好。</p>
+<p align="center"><b>🎯 English：</b>Anything is fine, as long as it makes them laugh.</p>
+<p align="center"><sub>— 人间失格</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
