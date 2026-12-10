@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=28b0f825" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=c7660188" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=b25f" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=2d2c" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E6%80%8E%E6%A0%B7%E9%83%BD%E5%A5%BD%EF%BC%8C%E5%8F%AA%E8%A6%81%E8%83%BD%E8%AE%A9%E4%BB%96%E4%BB%AC%E5%8F%91%E7%AC%91%E5%B0%B1%E5%A5%BD%E3%80%82;Anything%20is%20fine%2C%20as%20long%20as%20it%20makes%20them%20laugh." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%8D%83%E4%B8%87%E9%87%91%E5%85%89%E7%A0%B4%E4%BA%91%E8%80%8C%E5%87%BA%EF%BC%8C%E4%BA%8E%E5%9F%8E%E5%B8%82%E4%B8%AD%E8%B4%AF%E7%A9%BF%E5%A4%A9%E5%9C%B0%E3%80%82;Countless%20rays%20of%20light%20burst%20through%20the%20clouds%2C%20piercing%20through%20the%20heavens%20and%20earth%20in%20the%20city." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>怎样都好，只要能让他们发笑就好。</p>
-<p align="center"><b>🎯 English：</b>Anything is fine, as long as it makes them laugh.</p>
-<p align="center"><sub>— 人间失格</sub></p>
+<p align="center"><b>🎯 中文：</b>千万金光破云而出，于城市中贯穿天地。</p>
+<p align="center"><b>🎯 English：</b>Countless rays of light burst through the clouds, piercing through the heavens and earth in the city.</p>
+<p align="center"><sub>— 破云</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
