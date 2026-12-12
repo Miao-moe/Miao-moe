@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=bd04707f" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=0061eac5" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=c2ac" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=012c" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%B7%AE%E8%B7%9D%E5%B9%B6%E4%B8%8D%E5%8F%AF%E6%80%95%EF%BC%8C%E5%8F%AF%E6%80%95%E7%9A%84%E6%98%AF%E5%9B%A0%E4%B8%BA%E5%B7%AE%E8%B7%9D%E8%80%8C%E6%94%BE%E5%BC%83%E3%80%82;The%20gap%20is%20not%20scary%3B%20what%20is%20scary%20is%20giving%20up%20because%20of%20the%20gap." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E8%A8%80%E5%BF%B5%E5%90%9B%E5%AD%90%EF%BC%8C%E6%B8%A9%E5%85%B6%E5%A6%82%E7%8E%89%E3%80%82;MYMEMORY%20WARNING%3A%20YOU%20USED%20ALL%20AVAILABLE%20FREE%20TRANSLATIONS%20FOR%20TODAY.%20NEXT%20AVAILABLE%20IN%2024%20HOURS%2000%20MINUTES%2000%20SECONDS%20VISIT%20HTTPS%3A//MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP%20TO%20TRANSLATE%20MORE" alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>差距并不可怕，可怕的是因为差距而放弃。</p>
-<p align="center"><b>🎯 English：</b>The gap is not scary; what is scary is giving up because of the gap.</p>
-<p align="center"><sub>— 全职高手</sub></p>
+<p align="center"><b>🎯 中文：</b>言念君子，温其如玉。</p>
+<p align="center"><b>🎯 English：</b>MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE</p>
+<p align="center"><sub>— 《诗经·国风·秦风·小戎》</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
