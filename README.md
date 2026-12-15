@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=2fbfb50b" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=ef641a32" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=d725" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=78be" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%B7%B2%E6%9C%89%E4%B9%8B%E4%BA%8B%E5%90%8E%E5%BF%85%E5%86%8D%E6%9C%89%EF%BC%8C%E5%B7%B2%E8%A1%8C%E4%B9%8B%E4%BA%8B%E5%90%8E%E5%BF%85%E5%86%8D%E8%A1%8C%E3%80%82;What%20has%20been%20will%20be%20again%2C%20what%20has%20been%20done%20will%20be%20done%20again%3B" alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E8%A1%A1%E9%87%8F%E4%BA%BA%E7%94%9F%E4%BB%B7%E5%80%BC%E7%9A%84%E5%B9%B6%E4%B8%8D%E6%98%AF%E7%94%9F%E5%91%BD%E7%9A%84%E9%95%BF%E5%BA%A6%EF%BC%8C%E8%80%8C%E6%98%AF%E7%94%9F%E5%91%BD%E7%9A%84%E5%AE%BD%E5%BA%A6%E3%80%82;It%20is%20not%20the%20length%20of%20life%20that%20measures%20its%20value%2C%20but%20the%20breadth%20of%20it." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>已有之事后必再有，已行之事后必再行。</p>
-<p align="center"><b>🎯 English：</b>What has been will be again, what has been done will be done again;</p>
-<p align="center"><sub>— 圣经·传道书</sub></p>
+<p align="center"><b>🎯 中文：</b>衡量人生价值的并不是生命的长度，而是生命的宽度。</p>
+<p align="center"><b>🎯 English：</b>It is not the length of life that measures its value, but the breadth of it.</p>
+<p align="center"><sub>— 查理九世</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
