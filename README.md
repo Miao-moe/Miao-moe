@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=ef641a32" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=1ede5418" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=78be" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=04f5" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E8%A1%A1%E9%87%8F%E4%BA%BA%E7%94%9F%E4%BB%B7%E5%80%BC%E7%9A%84%E5%B9%B6%E4%B8%8D%E6%98%AF%E7%94%9F%E5%91%BD%E7%9A%84%E9%95%BF%E5%BA%A6%EF%BC%8C%E8%80%8C%E6%98%AF%E7%94%9F%E5%91%BD%E7%9A%84%E5%AE%BD%E5%BA%A6%E3%80%82;It%20is%20not%20the%20length%20of%20life%20that%20measures%20its%20value%2C%20but%20the%20breadth%20of%20it." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E8%BF%99%E6%98%AF%E9%BB%84%E6%98%8F%E7%9A%84%E5%A4%AA%E9%98%B3%EF%BC%8C%E6%88%91%E4%BB%AC%E5%8D%B4%E6%8A%8A%E5%AE%83%E5%BD%93%E6%88%90%E4%BA%86%E9%BB%8E%E6%98%8E%E7%9A%84%E6%9B%99%E5%85%89%E3%80%82;This%20is%20the%20setting%20sun%2C%20but%20we%20mistake%20it%20for%20the%20dawn%27s%20first%20light." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>衡量人生价值的并不是生命的长度，而是生命的宽度。</p>
-<p align="center"><b>🎯 English：</b>It is not the length of life that measures its value, but the breadth of it.</p>
-<p align="center"><sub>— 查理九世</sub></p>
+<p align="center"><b>🎯 中文：</b>这是黄昏的太阳，我们却把它当成了黎明的曙光。</p>
+<p align="center"><b>🎯 English：</b>This is the setting sun, but we mistake it for the dawn's first light.</p>
+<p align="center"><sub>— 巴黎圣母院</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
