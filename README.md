@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=1d77dc8e" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=81ee4a45" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=dc85" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=6540" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E8%AF%BB%E4%B9%A6%E5%BF%8C%E6%AD%BB%E8%AF%BB%EF%BC%8C%E6%AD%BB%E8%AF%BB%E9%92%BB%E7%89%9B%E8%A7%92%E3%80%82;Avoid%20rote%20learning%20when%20studying%2C%20as%20it%20leads%20to%20getting%20bogged%20down%20in%20details." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%87%A1%E6%98%AF%E8%BF%87%E5%BE%80%EF%BC%8C%E7%9A%86%E4%B8%BA%E5%BA%8F%E7%AB%A0%E3%80%82;MYMEMORY%20WARNING%3A%20YOU%20USED%20ALL%20AVAILABLE%20FREE%20TRANSLATIONS%20FOR%20TODAY.%20NEXT%20AVAILABLE%20IN%2024%20HOURS%2000%20MINUTES%2000%20SECONDS%20VISIT%20HTTPS%3A//MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP%20TO%20TRANSLATE%20MORE" alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>读书忌死读，死读钻牛角。</p>
-<p align="center"><b>🎯 English：</b>Avoid rote learning when studying, as it leads to getting bogged down in details.</p>
-<p align="center"><sub>— 叶圣陶</sub></p>
+<p align="center"><b>🎯 中文：</b>凡是过往，皆为序章。</p>
+<p align="center"><b>🎯 English：</b>MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE</p>
+<p align="center"><sub>— 暴风雨</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
