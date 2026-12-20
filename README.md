@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=81ee4a45" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=58208d7b" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=6540" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=eec9" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%87%A1%E6%98%AF%E8%BF%87%E5%BE%80%EF%BC%8C%E7%9A%86%E4%B8%BA%E5%BA%8F%E7%AB%A0%E3%80%82;MYMEMORY%20WARNING%3A%20YOU%20USED%20ALL%20AVAILABLE%20FREE%20TRANSLATIONS%20FOR%20TODAY.%20NEXT%20AVAILABLE%20IN%2024%20HOURS%2000%20MINUTES%2000%20SECONDS%20VISIT%20HTTPS%3A//MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP%20TO%20TRANSLATE%20MORE" alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%9C%A8%E6%B0%B8%E6%81%92%E4%B8%8E%E8%99%9A%E6%97%A0%E4%B9%8B%E9%97%B4%EF%BC%8C%E4%B8%BA%E4%BD%A0%E6%B2%89%E9%BB%98%E3%80%82;Between%20eternity%20and%20nothingness%2C%20I%20remain%20silent%20for%20you." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>凡是过往，皆为序章。</p>
-<p align="center"><b>🎯 English：</b>MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE</p>
-<p align="center"><sub>— 暴风雨</sub></p>
+<p align="center"><b>🎯 中文：</b>在永恒与虚无之间，为你沉默。</p>
+<p align="center"><b>🎯 English：</b>Between eternity and nothingness, I remain silent for you.</p>
+<p align="center"><sub>— 请以你的名字呼唤我</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
