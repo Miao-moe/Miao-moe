@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=58208d7b" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=8aba3cff" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=eec9" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=6b25" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%9C%A8%E6%B0%B8%E6%81%92%E4%B8%8E%E8%99%9A%E6%97%A0%E4%B9%8B%E9%97%B4%EF%BC%8C%E4%B8%BA%E4%BD%A0%E6%B2%89%E9%BB%98%E3%80%82;Between%20eternity%20and%20nothingness%2C%20I%20remain%20silent%20for%20you." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E6%89%80%E4%BB%A5%E4%BB%96%E5%85%81%E8%AE%B8%EF%BC%8C%E4%BB%96%E7%BA%B5%E5%AE%B9%EF%BC%8C%E4%BB%96%E4%B8%80%E8%B4%A5%E6%B6%82%E5%9C%B0%E3%80%82;So%20he%20allowed%20it%2C%20he%20indulged%20it%2C%20and%20he%20was%20utterly%20defeated." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>在永恒与虚无之间，为你沉默。</p>
-<p align="center"><b>🎯 English：</b>Between eternity and nothingness, I remain silent for you.</p>
-<p align="center"><sub>— 请以你的名字呼唤我</sub></p>
+<p align="center"><b>🎯 中文：</b>所以他允许，他纵容，他一败涂地。</p>
+<p align="center"><b>🎯 English：</b>So he allowed it, he indulged it, and he was utterly defeated.</p>
+<p align="center"><sub>— 无限练习生</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
