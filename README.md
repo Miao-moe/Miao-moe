@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=e4b8b780" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=90a549e1" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=cccc" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=49fc" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E4%BD%A0%E5%A6%82%E6%9E%9C%E6%83%B3%E5%BF%B5%E4%B8%80%E4%B8%AA%E4%BA%BA%EF%BC%8C%E5%B0%B1%E4%BC%9A%E5%8F%98%E6%88%90%E5%BE%AE%E9%A3%8E%EF%BC%8C%E8%BD%BB%E8%BD%BB%E6%8E%A0%E8%BF%87%E4%BB%96%E7%9A%84%E8%BA%AB%E8%BE%B9%E3%80%82;If%20you%20miss%20someone%2C%20you%20become%20a%20gentle%20breeze%20that%20softly%20brushes%20past%20them." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%8F%A4%E6%9D%A5%E5%90%8D%E5%B0%86%E5%A6%82%E7%BE%8E%E4%BA%BA%EF%BC%8C%E4%B8%8D%E4%BD%BF%E4%BA%BA%E9%97%B4%E8%A7%81%E7%99%BD%E5%A4%B4%E3%80%82;Since%20ancient%20times%2C%20renowned%20generals%2C%20like%20beautiful%20women%2C%20never%20let%20the%20world%20see%20their%20gray%20hair." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>你如果想念一个人，就会变成微风，轻轻掠过他的身边。</p>
-<p align="center"><b>🎯 English：</b>If you miss someone, you become a gentle breeze that softly brushes past them.</p>
-<p align="center"><sub>— 从你的全世界路过</sub></p>
+<p align="center"><b>🎯 中文：</b>古来名将如美人，不使人间见白头。</p>
+<p align="center"><b>🎯 English：</b>Since ancient times, renowned generals, like beautiful women, never let the world see their gray hair.</p>
+<p align="center"><sub>— 紫川</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
