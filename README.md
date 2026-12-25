@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=90a549e1" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=ca7c32cd" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=49fc" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=77f2" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%8F%A4%E6%9D%A5%E5%90%8D%E5%B0%86%E5%A6%82%E7%BE%8E%E4%BA%BA%EF%BC%8C%E4%B8%8D%E4%BD%BF%E4%BA%BA%E9%97%B4%E8%A7%81%E7%99%BD%E5%A4%B4%E3%80%82;Since%20ancient%20times%2C%20renowned%20generals%2C%20like%20beautiful%20women%2C%20never%20let%20the%20world%20see%20their%20gray%20hair." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E7%A5%9E%E6%98%8E%E9%AB%98%E6%82%AC%E4%BA%8E%E6%9C%88%EF%BC%8C%E5%87%A1%E4%BA%BA%E6%89%A7%E5%88%80%E5%90%91%E5%A4%A9%E3%80%82;The%20gods%20hang%20high%20above%20the%20moon%2C%20and%20mortals%20raise%20their%20swords%20to%20the%20sky." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>古来名将如美人，不使人间见白头。</p>
-<p align="center"><b>🎯 English：</b>Since ancient times, renowned generals, like beautiful women, never let the world see their gray hair.</p>
-<p align="center"><sub>— 紫川</sub></p>
+<p align="center"><b>🎯 中文：</b>神明高悬于月，凡人执刀向天。</p>
+<p align="center"><b>🎯 English：</b>The gods hang high above the moon, and mortals raise their swords to the sky.</p>
+<p align="center"><sub>— 我在精神病院学斩神</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
