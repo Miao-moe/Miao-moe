@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=270c815b" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=8f22380e" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=2461" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=89e0" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%A6%82%E6%9E%9C%E4%B8%8D%E6%98%AF%E7%88%B1%E4%BA%BA%EF%BC%8C%E9%82%A3%E5%93%A5%E5%93%A5%E6%88%91%E4%B9%9F%E4%B8%8D%E8%A6%81%E3%80%82;MYMEMORY%20WARNING%3A%20YOU%20USED%20ALL%20AVAILABLE%20FREE%20TRANSLATIONS%20FOR%20TODAY.%20NEXT%20AVAILABLE%20IN%2024%20HOURS%2000%20MINUTES%2000%20SECONDS%20VISIT%20HTTPS%3A//MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP%20TO%20TRANSLATE%20MORE" alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E8%87%AA%E7%AB%8B%E8%80%85%E4%BA%BA%E6%81%92%E7%AB%8B%E4%B9%8B%EF%BC%8C%E8%87%AA%E5%8A%A9%E8%80%85%E5%A4%A9%E5%8A%A9%E4%B9%8B%E3%80%82;Those%20who%20stand%20on%20their%20own%20will%20always%20stand%2C%20and%20those%20who%20help%20themselves%20will%20be%20helped%20by%20heaven." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>如果不是爱人，那哥哥我也不要。</p>
-<p align="center"><b>🎯 English：</b>MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE</p>
-<p align="center"><sub>— 纸飞机</sub></p>
+<p align="center"><b>🎯 中文：</b>自立者人恒立之，自助者天助之。</p>
+<p align="center"><b>🎯 English：</b>Those who stand on their own will always stand, and those who help themselves will be helped by heaven.</p>
+<p align="center"><sub>— 与弟书</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
