@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=8f22380e" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=46f7d072" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=89e0" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=33d4" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E8%87%AA%E7%AB%8B%E8%80%85%E4%BA%BA%E6%81%92%E7%AB%8B%E4%B9%8B%EF%BC%8C%E8%87%AA%E5%8A%A9%E8%80%85%E5%A4%A9%E5%8A%A9%E4%B9%8B%E3%80%82;Those%20who%20stand%20on%20their%20own%20will%20always%20stand%2C%20and%20those%20who%20help%20themselves%20will%20be%20helped%20by%20heaven." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%8F%A4%E6%9D%A5%E5%90%8D%E5%B0%86%E5%A6%82%E7%BE%8E%E4%BA%BA%EF%BC%8C%E4%B8%8D%E4%BD%BF%E4%BA%BA%E9%97%B4%E8%A7%81%E7%99%BD%E5%A4%B4%E3%80%82;Since%20ancient%20times%2C%20renowned%20generals%2C%20like%20beautiful%20women%2C%20never%20let%20the%20world%20see%20their%20gray%20hair." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>自立者人恒立之，自助者天助之。</p>
-<p align="center"><b>🎯 English：</b>Those who stand on their own will always stand, and those who help themselves will be helped by heaven.</p>
-<p align="center"><sub>— 与弟书</sub></p>
+<p align="center"><b>🎯 中文：</b>古来名将如美人，不使人间见白头。</p>
+<p align="center"><b>🎯 English：</b>Since ancient times, renowned generals, like beautiful women, never let the world see their gray hair.</p>
+<p align="center"><sub>— 紫川</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
