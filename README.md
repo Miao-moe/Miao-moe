@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=46f7d072" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=c72babf2" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=33d4" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=0c33" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%8F%A4%E6%9D%A5%E5%90%8D%E5%B0%86%E5%A6%82%E7%BE%8E%E4%BA%BA%EF%BC%8C%E4%B8%8D%E4%BD%BF%E4%BA%BA%E9%97%B4%E8%A7%81%E7%99%BD%E5%A4%B4%E3%80%82;Since%20ancient%20times%2C%20renowned%20generals%2C%20like%20beautiful%20women%2C%20never%20let%20the%20world%20see%20their%20gray%20hair." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E4%B9%83%E7%9F%A5%E4%B8%80%E6%AD%BB%E7%94%9F%E4%B8%BA%E8%99%9A%E8%AF%9E%EF%BC%8C%E9%BD%90%E5%BD%AD%E6%AE%87%E4%B8%BA%E5%A6%84%E4%BD%9C%E3%80%82;Then%20I%20realized%20that%20life%20and%20death%20are%20illusory%2C%20and%20that%20to%20equate%20the%20short-lived%20with%20the%20long-lived%20is%20a%20delusion." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>古来名将如美人，不使人间见白头。</p>
-<p align="center"><b>🎯 English：</b>Since ancient times, renowned generals, like beautiful women, never let the world see their gray hair.</p>
-<p align="center"><sub>— 紫川</sub></p>
+<p align="center"><b>🎯 中文：</b>乃知一死生为虚诞，齐彭殇为妄作。</p>
+<p align="center"><b>🎯 English：</b>Then I realized that life and death are illusory, and that to equate the short-lived with the long-lived is a delusion.</p>
+<p align="center"><sub>— 兰亭集序</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
