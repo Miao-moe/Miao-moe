@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=c72babf2" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=243f28f3" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=0c33" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=8653" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E4%B9%83%E7%9F%A5%E4%B8%80%E6%AD%BB%E7%94%9F%E4%B8%BA%E8%99%9A%E8%AF%9E%EF%BC%8C%E9%BD%90%E5%BD%AD%E6%AE%87%E4%B8%BA%E5%A6%84%E4%BD%9C%E3%80%82;Then%20I%20realized%20that%20life%20and%20death%20are%20illusory%2C%20and%20that%20to%20equate%20the%20short-lived%20with%20the%20long-lived%20is%20a%20delusion." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%BF%83%E4%BC%BC%E5%B7%B2%E7%81%B0%E4%B9%8B%E6%9C%A8%EF%BC%8C%E8%BA%AB%E5%A6%82%E4%B8%8D%E7%B3%BB%E4%B9%8B%E8%88%9F%E3%80%82%E9%97%AE%E6%B1%9D%E5%B9%B3%E7%94%9F%E5%8A%9F%E4%B8%9A%EF%BC%8C%E9%BB%84%E5%B7%9E%E6%83%A0%E5%B7%9E%E5%84%8B%E5%B7%9E%E3%80%82;My%20heart%20is%20like%20a%20dead%20tree%2C%20and%20my%20body%20is%20like%20an%20untethered%20boat.%20Ask%20about%20your%20lifetime%20achievements%3A%20Huangzhou%2C%20Huizhou%2C%20and%20Danzhou." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>乃知一死生为虚诞，齐彭殇为妄作。</p>
-<p align="center"><b>🎯 English：</b>Then I realized that life and death are illusory, and that to equate the short-lived with the long-lived is a delusion.</p>
-<p align="center"><sub>— 兰亭集序</sub></p>
+<p align="center"><b>🎯 中文：</b>心似已灰之木，身如不系之舟。问汝平生功业，黄州惠州儋州。</p>
+<p align="center"><b>🎯 English：</b>My heart is like a dead tree, and my body is like an untethered boat. Ask about your lifetime achievements: Huangzhou, Huizhou, and Danzhou.</p>
+<p align="center"><sub>— 自题金山画像</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
