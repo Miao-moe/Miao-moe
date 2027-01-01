@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=b11b6def" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=7f371445" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=9d30" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=176e" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E4%BA%BA%E7%94%9F%E5%9C%A8%E4%B8%96%EF%BC%8C%E6%B0%B8%E8%BF%9C%E4%B9%9F%E4%B8%8D%E8%AF%A5%E6%BC%94%E6%88%8F%E4%BD%9C%E5%81%87%E3%80%82;In%20this%20life%2C%20one%20should%20never%20pretend%20or%20act%20falsely." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E9%99%88%E6%99%AF%E6%B7%B1%EF%BC%8C%E5%96%9C%E6%AC%A2%E5%B1%B1%E8%BF%98%E6%98%AF%E6%B5%B7%EF%BC%9F%E2%80%94%E2%80%94%E5%96%9C%E6%AC%A2%E4%BD%A0%E3%80%82;Chen%20Jingshen%2C%20do%20you%20prefer%20mountains%20or%20the%20sea%3F%20%E2%80%94%E2%80%94%20I%20like%20you." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>人生在世，永远也不该演戏作假。</p>
-<p align="center"><b>🎯 English：</b>In this life, one should never pretend or act falsely.</p>
-<p align="center"><sub>— 局外人</sub></p>
+<p align="center"><b>🎯 中文：</b>陈景深，喜欢山还是海？——喜欢你。</p>
+<p align="center"><b>🎯 English：</b>Chen Jingshen, do you prefer mountains or the sea? —— I like you.</p>
+<p align="center"><sub>— 放学等我</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
