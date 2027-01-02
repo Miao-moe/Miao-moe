@@ -27,7 +27,7 @@
 
 <!-- MOE_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/moez?r=7f371445" width="400" alt="萌图" />
+  <img src="https://t.alcy.cc/moez?r=eecedc3d" width="400" alt="萌图" />
 </p>
 <!-- MOE_IMG_END -->
 
@@ -40,7 +40,7 @@
 
 <!-- FOX_IMG_START -->
 <p align="center">
-  <img src="https://t.alcy.cc/xhl?r=176e" width="400" alt="小狐狸" />
+  <img src="https://t.alcy.cc/xhl?r=a557" width="400" alt="小狐狸" />
 </p>
 <!-- FOX_IMG_END -->
 
@@ -53,12 +53,12 @@
 
 <!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E9%99%88%E6%99%AF%E6%B7%B1%EF%BC%8C%E5%96%9C%E6%AC%A2%E5%B1%B1%E8%BF%98%E6%98%AF%E6%B5%B7%EF%BC%9F%E2%80%94%E2%80%94%E5%96%9C%E6%AC%A2%E4%BD%A0%E3%80%82;Chen%20Jingshen%2C%20do%20you%20prefer%20mountains%20or%20the%20sea%3F%20%E2%80%94%E2%80%94%20I%20like%20you." alt="Daily Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=%E5%B9%B4%E9%95%BF%E8%80%85%E6%9C%80%E5%A4%A7%E7%9A%84%E4%BF%AE%E5%85%BB%E5%B0%B1%E6%98%AF%E6%8E%A7%E5%88%B6%E4%BD%8F%E6%89%B9%E8%AF%84%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E6%AC%B2%E6%9C%9B%E3%80%82;The%20greatest%20virtue%20of%20older%20people%20is%20to%20control%20their%20desire%20to%20criticize%20younger%20people." alt="Daily Quote" />
 </p>
 
-<p align="center"><b>🎯 中文：</b>陈景深，喜欢山还是海？——喜欢你。</p>
-<p align="center"><b>🎯 English：</b>Chen Jingshen, do you prefer mountains or the sea? —— I like you.</p>
-<p align="center"><sub>— 放学等我</sub></p>
+<p align="center"><b>🎯 中文：</b>年长者最大的修养就是控制住批评年轻人的欲望。</p>
+<p align="center"><b>🎯 English：</b>The greatest virtue of older people is to control their desire to criticize younger people.</p>
+<p align="center"><sub>— 月亮与六便士</sub></p>
 <!-- DAILY_QUOTE_END -->
 
 <p align="center"><sub>✨ 来源于 <a href="https://hitokoto.cn">一言 API</a> ✨</sub></p>
